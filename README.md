@@ -20,7 +20,7 @@ de recherche sémantique. Diplômée d'un **Master Big Data & Intelligence Artif
 
 ### Compétences
 
-**En entreprise** : Java · JavaScript · Python (FastAPI) · NestJS · API REST · recherche sémantique · Docker · Jenkins ·
+**En entreprise** : Python (FastAPI) · JavaScript · NestJS · API REST · recherche sémantique · Docker · Jenkins ·
 GitLab CI · Postman · Graylog · Grafana · maintenance applicative (TMA)
 
 **En projets** : Django · Hugging Face · fine-tuning / LoRA · scikit-learn · Next.js · React · TypeScript ·
