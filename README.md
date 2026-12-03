@@ -1,6 +1,6 @@
 ## Ines Assia HOUNKPONOU
 
-**Développeuse backend Python & intégration IA** · Valenciennes, France
+**Développeuse backend Python & intégration IA** · Valenciennes, France<br>
 Disponible dès décembre 2026 : CDI à Valenciennes, Lille et alentours, et missions freelance.
 
 De 2023 à 2026, j'ai été développeuse à l'**ASIN**, l'Agence des Systèmes d'Information et du Numérique
